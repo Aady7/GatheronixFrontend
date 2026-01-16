@@ -175,23 +175,7 @@ Individual hotel card displaying:
 - Pricing section with discount badge
 - "Select" button
 
-## 🎨 Styling Guidelines
 
-- **Filter Panel**: 
-  - Width: 247px
-  - Height: 1048px (with scroll)
-  - Border radius: 10px
-  - Border width: 0.8px
-  - Text: 14px, letter-spacing: 0, font-weight: 400
-
-- **Hotel Card**:
-  - Width: 1038px
-  - Height: 187px
-  - Border radius: 10px
-  - Border width: 0.8px
-  - Hotel name: 16px
-  - Details: 12px
-  - Price: 20px
 
 ## 🚀 Development
 
